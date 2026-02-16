@@ -1,0 +1,164 @@
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  background: #f8f9fa;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #4cafef, #007bff);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin: 10px 0 20px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+header nav a {
+  color: white;
+  margin: 0 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+header nav a:hover {
+  color: #ffeb3b;
+  transform: scale(1.1);
+}
+
+/* Sections */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section:nth-of-type(even) {
+  background: #e9f2ff;
+}
+
+/* Section Titles */
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #007bff;
+  position: relative;
+  display: inline-block;
+}
+
+.section h2::after {
+  content: '';
+  display: block;
+  width: 50%;
+  height: 3px;
+  background: #4cafef;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Projects */
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  border-radius: 15px;
+  padding: 25px 20px;
+  width: 260px;
+  background: white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 10px 0 15px;
+}
+
+.project-card a {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #4cafef;
+  color: white;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.project-card a:hover {
+  background: #007bff;
+}
+
+/* Contact Section */
+#contact p, #contact a {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+#contact a {
+  color: #007bff;
+}
+
+#contact a:hover {
+  color: #4cafef;
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #007bff;
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projects {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+}
